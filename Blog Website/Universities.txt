@@ -1,0 +1,55 @@
+MOE
+
+1)Jillin -
+2)Fujian -
+3)Guangxi -
+4)Jinzhou -
+5)Kunming -
+6)Dalian -
+7)Huazhong -
+8)China Medical University -
+9)Capital Medical University 
+10)Tianjin Medical University
+11)Shandong Uni
+12)Fudan Uni
+13)XinJiang Uni
+14)Nanjing Medical Uni
+15)Jiangsu University
+16)Wenzhou Medical College
+
+Non MOE
+
+1)Guangdong -
+2)Yan'an -
+3)Jinning -
+4)Hubei Minzu -
+5)Hubei University of Arts and Sciences -
+6)Yichun University -
+7)Heibei North University -
+8)Kunming University(KUST) -
+9)Wuhan University(WUST)
+10)Youjiang Medical University
+11)Weifang Medical University
+
+All Unis
+
+1)Peking University
+2)Tsinghua University
+3)Renmin University of China
+4)Beijing Normal University
+5)Beihang University
+6)Beijing Institute of Technology
+7)China Agricultural University
+8)Beijing Institute of Technology
+9)China Agricultural University
+10)Minzu University of China
+11)Nankai University
+12)Tianjin University
+13)Dalian University of Technology
+14)Northeastern University
+15)Harbin Institute of Technology
+16)Jilin University - Dup
+17)Fudan University
+18)Shanghai Jiao Tong University
+
+

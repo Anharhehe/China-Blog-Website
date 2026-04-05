@@ -1,0 +1,10 @@
+`${process.env.NEXT_PUBLIC_API_URL}/api/university?id=${id}`
+
+
+client
+src
+app
+universities
+id
+page.js
+line 19
